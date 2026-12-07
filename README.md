@@ -94,7 +94,7 @@ The full documentation is at [geiserx.github.io/spinnaker-mcp](https://geiserx.g
 
 If you need a host for the server or want to watch what your pipelines deploy, these tools may help:
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS with Docker to run the spinnaker-mcp container; up to 20% off your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Linux VPS with Docker to run the spinnaker-mcp container; up to 20% off your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[Better Stack](https://betterstack.com/?ref=b-kcns)** — uptime monitoring, status pages and log management for the services your pipelines deploy.
 - **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
 - More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**, and on the docs site: [Tools & Discounts](https://geiserx.github.io/spinnaker-mcp/tools/).

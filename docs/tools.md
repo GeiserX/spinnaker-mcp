@@ -6,7 +6,7 @@ spinnaker-mcp runs next to your Spinnaker Gate. If you want a host for it, or wa
 
 | Tool | How it helps | Discount / code |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS with Docker to run the spinnaker-mcp container | **Up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`) |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | A Linux VPS with Docker to run the spinnaker-mcp container | **Up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`) |
 | [Better Stack](https://betterstack.com/?ref=b-kcns) | Uptime monitoring, status pages and log management for the services your pipelines deploy | — |
 
 ## Companion projects
