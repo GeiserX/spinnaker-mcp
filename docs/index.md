@@ -97,6 +97,10 @@ flowchart LR
 - Something else: open an [issue](https://github.com/GeiserX/spinnaker-mcp/issues) with the server's log lines. A security problem goes through the [security policy](https://github.com/GeiserX/spinnaker-mcp/blob/main/SECURITY.md), never a public issue.
 - Running the tests and trying the server in MCP Inspector: [Development](development.md). The other MCP servers in the family and where this one is listed: [Related projects](related.md).
 
+## Support this project
+
+spinnaker-mcp is free. Hosting offers with a discount for you, CashPilot, and the ways to back the work directly are on [Support this project](support.md).
+
 ## License
 
 spinnaker-mcp is released under the [GPL-3.0-or-later](https://github.com/GeiserX/spinnaker-mcp/blob/main/LICENSE) license. It is built on [mcp-go](https://github.com/mark3labs/mcp-go).
