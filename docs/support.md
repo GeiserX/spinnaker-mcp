@@ -8,8 +8,8 @@ spinnaker-mcp is free and open source, built and maintained by one developer. Th
 
 | Provider | Good for | What you get |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS with Docker to run spinnaker-mcp and the services around it | 20% off your first plan with the code `ZETQINFOOMAB` |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | running it as a managed service, with no server to look after | $20 of credit when you move to a paid plan |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS with Docker for your own self-hosted services | 20% off your first plan with the code `ZETQINFOOMAB` |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | managed hosting for apps and databases, with no server to look after | $20 of credit when you move to a paid plan |
 
 You do not need any of them to use spinnaker-mcp. Every other offer, and the other ways to support GeiserX projects, are on the [referrals hub](https://geiserx.github.io/referrals/).
 
