@@ -4,12 +4,12 @@ spinnaker-mcp is free and open source, built and maintained by one developer. Th
 
 ## Hosting
 
-**Disclosure.** The links in this table are affiliate links: if you sign up through them, the maintainer earns a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
 | Provider | Good for | What you get |
 |---|---|---|
-| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS with Docker for your own self-hosted services | 20% off your first plan with the code `ZETQINFOOMAB` |
-| [Railway](https://railway.com?referralCode=QfZlHJ) | managed hosting for apps and databases, with no server to look after | $20 of credit when you move to a paid plan |
+| [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) | a Linux VPS with Docker for your own self-hosted services | up to 20% off your first 12+ month plan |
+| [Railway](https://railway.com?referralCode=QfZlHJ) | managed hosting for apps and databases, with no server to look after | $20 credit when you upgrade to a paid plan |
 
 You do not need any of them to use spinnaker-mcp. Every other offer, and the other ways to support GeiserX projects, are on the [referrals hub](https://geiserx.github.io/referrals/).
 
@@ -21,5 +21,4 @@ You do not need any of them to use spinnaker-mcp. Every other offer, and the oth
 
 - A star on [GitHub](https://github.com/GeiserX/spinnaker-mcp) helps other people find the project.
 - [GitHub Sponsors](https://github.com/sponsors/geiserx)
-- [Patreon](https://www.patreon.com/geiser)
 - [Buy Me a Coffee](https://www.buymeacoffee.com/geiser)
