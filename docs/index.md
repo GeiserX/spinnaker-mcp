@@ -97,6 +97,10 @@ flowchart LR
 - Something else: open an [issue](https://github.com/GeiserX/spinnaker-mcp/issues) with the server's log lines. A security problem goes through the [security policy](https://github.com/GeiserX/spinnaker-mcp/blob/main/SECURITY.md), never a public issue.
 - Running the tests and trying the server in MCP Inspector: [Development](development.md). The other MCP servers in the family and where this one is listed: [Related projects](related.md).
 
+## Useful tools & discounts
+
+Looking for a VPS to run the server (up to 20% off at Hostinger), uptime monitoring for what your pipelines deploy, or companion GeiserX tools? See [Tools & Discounts](tools.md).
+
 ## License
 
 spinnaker-mcp is released under the [GPL-3.0-or-later](https://github.com/GeiserX/spinnaker-mcp/blob/main/LICENSE) license. It is built on [mcp-go](https://github.com/mark3labs/mcp-go).
