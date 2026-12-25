@@ -1,3 +1,8 @@
+---
+title: "Test spinnaker-mcp with Go race tests and MCP Inspector"
+description: "Run race-enabled Go tests, verify tool behavior with MCP Inspector, and follow contribution and code of conduct guidelines for spinnaker-mcp."
+---
+
 # Development
 
 ## Testing

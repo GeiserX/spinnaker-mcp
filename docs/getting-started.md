@@ -1,3 +1,8 @@
+---
+title: "Install spinnaker-mcp via npm, Docker, Helm, or Go"
+description: "Run spinnaker-mcp with npx, Docker, Kubernetes Helm, or go run, configure GATE_URL and SSO login, and add the mcpServers block to your client."
+---
+
 # Getting started
 
 Needs a reachable Spinnaker Gate URL and, for the npm package, Node 18 or newer.

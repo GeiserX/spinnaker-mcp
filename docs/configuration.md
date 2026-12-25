@@ -1,3 +1,8 @@
+---
+title: "Environment variables, Gate SSO login, toolsets, and HTTP"
+description: "Configure Gate bearer, basic, x509, and SSO session cookie auth, select TOOLSETS groups, and secure HTTP /mcp with bearer tokens and origins."
+---
+
 # Configuration
 
 | Variable | Default | Description |
