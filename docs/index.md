@@ -1,4 +1,6 @@
 ---
+title: "Spinnaker MCP server for pipelines, executions, and Gate API"
+description: "Connect Claude, Cursor, or any MCP client to Spinnaker Gate over stdio or HTTP with read-only defaults, pipeline tools, resources, and prompts."
 hide:
   - navigation
 ---

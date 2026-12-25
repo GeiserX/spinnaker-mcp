@@ -1,3 +1,8 @@
+---
+title: "Spinnaker MCP tools, resources, prompts, and JSON-RPC"
+description: "Explore read-only and mutating Spinnaker MCP tools for apps, pipelines, executions, and infrastructure, plus spinnaker:// resources and prompts."
+---
+
 # Usage
 
 The server exposes 38 tools, 10 resources and 5 prompts. [Toolsets](configuration.md#toolsets) choose which

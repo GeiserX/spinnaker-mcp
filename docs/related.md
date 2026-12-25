@@ -1,3 +1,8 @@
+---
+title: "MCP registry listings and other GeiserX MCP servers"
+description: "View Official MCP Registry, Glama, mcp.so, and awesome-mcp-servers listings for spinnaker-mcp alongside other GeiserX MCP servers."
+---
+
 # Related projects
 
 ## Listings

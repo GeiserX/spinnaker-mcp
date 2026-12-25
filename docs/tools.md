@@ -1,3 +1,8 @@
+---
+title: "VPS hosting, uptime monitoring, and discounts for Spinnaker"
+description: "Linux VPS hosting for running spinnaker-mcp in Docker, uptime monitoring for deployed services, CashPilot, and ways to sponsor development."
+---
+
 # Useful tools & discounts
 
 spinnaker-mcp runs next to your Spinnaker Gate. If you want a host for it, or want to watch what your pipelines deploy, these tools and discounts can help.
