@@ -4,7 +4,7 @@
 [project]
 site_name = "spinnaker-mcp"
 site_url = "https://geiserx.github.io/spinnaker-mcp/"
-site_description = "Let Claude, Cursor or any MCP client read and operate Spinnaker through its Gate API. 37 tools, 10 resources and 5 prompts in one Go binary, with a read-only mode."
+site_description = "Let Claude, Cursor or any MCP client read and operate Spinnaker through its Gate API. 38 tools, 10 resources and 5 prompts in one Go binary, with a read-only mode."
 repo_url = "https://github.com/GeiserX/spinnaker-mcp"
 repo_name = "GeiserX/spinnaker-mcp"
 edit_uri = "edit/main/docs/"
